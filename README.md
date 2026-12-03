@@ -30,7 +30,7 @@ récupérer le dépôt ; `make` sert seulement à des raccourcis facultatifs.
 Dans un terminal, exécuter :
 
 ```bash
-git clone https://github.com/ziaaad7/esinos.git
+git clone https://github.com/rayaaan7/esinos.git
 cd esinos
 cd code
 python3 -m esinos
